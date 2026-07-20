@@ -4,9 +4,16 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Hotel Sama Montería | Descanso Elegante Frente a la Ronda del Sinú</title>
-  <meta name="description" content="Hospédate en Hotel Sama Montería. Ubicación privilegiada frente al río Sinú, aire acondicionado, Wi-Fi gratis, comodidad 3 estrellas y reserva directa sin comisiones."/>
+  <!-- Canonical & OpenGraph GitHub Demo Links -->
+  <link rel="canonical" href="https://vs5467jose.github.io/hotel-sama-demo/"/>
+  <meta property="og:title" content="Hotel Sama Montería | Descanso Elegante Frente a la Ronda del Sinú"/>
+  <meta property="og:description" content="Hospédate en Hotel Sama Montería. Reserva directa sin comisiones por WhatsApp."/>
+  <meta property="og:url" content="https://vs5467jose.github.io/hotel-sama-demo/"/>
+  <meta property="og:type" content="website"/>
 
   <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
   
   <!-- Bootstrap 5 CSS & Icons -->
@@ -25,20 +32,23 @@
 </head>
 <body>
 
-  <!-- NAVBAR -->
-  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top py-3">
+  <!-- NAVBAR GLASSMORPHISM -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top py-3" aria-label="Navegación Principal">
     <div class="container px-md-5">
-      <a class="navbar-brand" href="#">HOTEL <span>Sama</span></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <i class="bi bi-building text-warning fs-3"></i>
+        <span>HOTEL <span>Sama</span></span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir Menú">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
         <ul class="navbar-nav align-items-center">
           <li class="nav-item"><a class="nav-link" href="#rooms">Habitaciones</a></li>
           <li class="nav-item"><a class="nav-link" href="#services">Servicios</a></li>
-          <li class="nav-item"><a class="nav-link" href="#direct">Reserva Directa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#booking">Reserva Directa</a></li>
           <li class="nav-item"><a class="nav-link" href="#location">Ubicación</a></li>
-          <li class="nav-item ms-lg-3"><a class="btn btn-nav-sama text-dark" href="#booking">🏨 Reservar Directo</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-nav-sama text-dark mt-2 mt-lg-0" href="#booking">🏨 Reservar Directo</a></li>
         </ul>
       </div>
     </div>
@@ -46,15 +56,42 @@
 
   <!-- HERO SECTION -->
   <section id="hero-sama">
-    <div class="container px-md-5 pt-5">
+    <div class="container px-md-5 py-5">
       <div class="row align-items-center">
-        <div class="col-lg-8 text-start pt-5">
-          <span class="badge badge-gold mb-3" data-aos="fade-right">📍 Montería, Córdoba · Frente a la Ronda del Sinú</span>
-          <h1 class="display-3 fw-bold text-white mb-3" data-aos="fade-up" data-aos-delay="100">Elegancia, Confort y <span>Naturaleza en un Solo Lugar</span></h1>
-          <p class="fs-5 text-white-50 mb-4" data-aos="fade-up" data-aos-delay="200">Disfruta de la mejor ubicación de Montería. Cerca del centro comercial, restaurantes principales y el encanto del parque lineal más grande de Latinoamérica.</p>
-          <div class="d-flex gap-3 flex-wrap" data-aos="fade-up" data-aos-delay="300">
-            <a href="#booking" class="btn btn-hero-primary">📅 Consultar Tarifas Directas</a>
-            <a href="#rooms" class="btn btn-hero-secondary">Ver Habitaciones →</a>
+        <div class="col-lg-9 text-start pt-5">
+          <span class="badge-gold mb-3" data-aos="fade-right">
+            <i class="bi bi-geo-alt-fill text-warning"></i> Montería, Córdoba · Frente a la Ronda del Sinú
+          </span>
+          <h1 class="display-3 fw-bold text-white mb-3" data-aos="fade-up" data-aos-delay="100">
+            Elegancia, Confort y <span class="text-warning">Naturaleza en un Solo Lugar</span>
+          </h1>
+          <p class="fs-5 text-white-50 mb-4 me-lg-5" data-aos="fade-up" data-aos-delay="200">
+            Disfruta de la ubicación más privilegiada de Montería. Frente al parque lineal más grande de Latinoamérica, cerca de restaurantes de primer nivel y centros comerciales.
+          </p>
+          
+          <div class="d-flex gap-3 flex-wrap align-items-center" data-aos="fade-up" data-aos-delay="300">
+            <a href="#booking" class="btn btn-hero-primary">
+              <i class="bi bi-whatsapp"></i> Consultar Tarifas Directas
+            </a>
+            <a href="#rooms" class="btn btn-hero-secondary">
+              Ver Habitaciones <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+
+          <!-- HERO QUICK STATS GRID -->
+          <div class="hero-stats-grid" data-aos="fade-up" data-aos-delay="400">
+            <div class="hero-stat-card">
+              <div class="hero-stat-number">0%</div>
+              <small class="text-muted">Comisiones por Intermediarios</small>
+            </div>
+            <div class="hero-stat-card">
+              <div class="hero-stat-number">100%</div>
+              <small class="text-muted">Frente a la Ronda del Sinú</small>
+            </div>
+            <div class="hero-stat-card">
+              <div class="hero-stat-number">&lt; 5 min</div>
+              <small class="text-muted">Confirmación por WhatsApp</small>
+            </div>
           </div>
         </div>
       </div>
@@ -65,105 +102,126 @@
   <section id="rooms" class="section-padding bg-dark-2">
     <div class="container px-md-5">
       <div class="row text-center mb-5 justify-content-center">
-        <div class="col-lg-6" data-aos="fade-up">
+        <div class="col-lg-7" data-aos="fade-up">
           <span class="text-warning text-uppercase small fw-bold tracking-wider">🛏️ Nuestras Opciones</span>
           <h2 class="display-5 fw-bold text-white mt-2">Habitaciones Diseñadas para tu Descanso</h2>
+          <p class="text-muted">Espacios climatizados, silenciosos y equipados con todo lo necesario para tu viaje de negocios o vacaciones.</p>
         </div>
       </div>
 
-      <div class="row g-4">
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-          <div class="room-card-sama h-100 d-flex flex-column justify-content-between">
-            <div class="room-card-body">
-              <span class="badge bg-primary mb-2">Individual / Ejecutivo</span>
-              <h3 class="text-white fw-bold h4">Habitación Sencilla</h3>
-              <p class="text-muted small">Cama confort de 1.40m, aire acondicionado, Smart TV, Wi-Fi de alta velocidad y escritorio de trabajo.</p>
+      <!-- MODERN GRID LAYOUT -->
+      <div class="rooms-grid-layout">
+        <!-- HABITACIÓN 1 -->
+        <div class="room-card-sama" data-aos="fade-up" data-aos-delay="100">
+          <div class="room-card-body">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="badge bg-primary px-3 py-2 rounded-pill">Ejecutivo / Individual</span>
+              <span class="small text-warning"><i class="bi bi-star-fill"></i> Recomendado</span>
             </div>
-            <div class="room-card-body border-top border-secondary d-flex justify-content-between align-items-center">
-              <div>
-                <span class="small text-muted d-block">Desde</span>
-                <span class="room-price-tag">$90.000 COP</span>
-              </div>
-              <a href="#booking" class="btn btn-outline-warning btn-sm">Reservar</a>
+            <h3 class="text-white fw-bold h4 mb-2">Habitación Sencilla</h3>
+            <p class="text-muted small mb-4">Cama confort de 1.40m, aire acondicionado de alto rendimiento, escritorio de trabajo ergonómico y Smart TV.</p>
+            
+            <div class="mb-4">
+              <span class="room-feature-tag"><i class="bi bi-wifi"></i> Wi-Fi 5G</span>
+              <span class="room-feature-tag"><i class="bi bi-snow"></i> Aire Acondicionado</span>
+              <span class="room-feature-tag"><i class="bi bi-tv"></i> Smart TV</span>
+              <span class="room-feature-tag"><i class="bi bi-cup-hot"></i> Café Gratis</span>
             </div>
+          </div>
+          <div class="room-card-body border-top border-secondary d-flex justify-content-between align-items-center">
+            <div>
+              <span class="small text-muted d-block">Tarifa por noche</span>
+              <span class="room-price-tag">$90.000 COP</span>
+            </div>
+            <a href="#booking" class="btn btn-outline-warning rounded-pill px-4">Reservar</a>
           </div>
         </div>
 
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-          <div class="room-card-sama h-100 d-flex flex-column justify-content-between">
-            <div class="room-card-body">
-              <span class="badge bg-warning text-dark mb-2">Parejas / Trabajo</span>
-              <h3 class="text-white fw-bold h4">Habitación Doble</h3>
-              <p class="text-muted small">Cama Queen Size, balcón con vista parcial, minibar, aire silencioso y baño privado amplio.</p>
+        <!-- HABITACIÓN 2 -->
+        <div class="room-card-sama" data-aos="fade-up" data-aos-delay="200">
+          <div class="room-card-body">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="badge bg-warning text-dark px-3 py-2 rounded-pill">Parejas / Trabajo</span>
+              <span class="small text-warning"><i class="bi bi-fire"></i> Más Vendida</span>
             </div>
-            <div class="room-card-body border-top border-secondary d-flex justify-content-between align-items-center">
-              <div>
-                <span class="small text-muted d-block">Desde</span>
-                <span class="room-price-tag">$130.000 COP</span>
-              </div>
-              <a href="#booking" class="btn btn-outline-warning btn-sm">Reservar</a>
+            <h3 class="text-white fw-bold h4 mb-2">Habitación Doble</h3>
+            <p class="text-muted small mb-4">Cama Queen Size, aire acondicionado ultrasilencioso, baño privado amplio, minibar y balcón con vista exterior.</p>
+            
+            <div class="mb-4">
+              <span class="room-feature-tag"><i class="bi bi-wifi"></i> Wi-Fi 5G</span>
+              <span class="room-feature-tag"><i class="bi bi-snow"></i> Aire Silencioso</span>
+              <span class="room-feature-tag"><i class="bi bi-door-open"></i> Balcón Vista</span>
+              <span class="room-feature-tag"><i class="bi bi-box-seam"></i> Minibar</span>
             </div>
+          </div>
+          <div class="room-card-body border-top border-secondary d-flex justify-content-between align-items-center">
+            <div>
+              <span class="small text-muted d-block">Tarifa por noche</span>
+              <span class="room-price-tag">$130.000 COP</span>
+            </div>
+            <a href="#booking" class="btn btn-outline-warning rounded-pill px-4">Reservar</a>
           </div>
         </div>
 
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
-          <div class="room-card-sama h-100 d-flex flex-column justify-content-between">
-            <div class="room-card-body">
-              <span class="badge bg-success mb-2">Familiar / Suite</span>
-              <h3 class="text-white fw-bold h4">Suite Familiar Sama</h3>
-              <p class="text-muted small">Dos ambientes independientes, dos camas dobles, zona de estar, cafetera y servicio a la habitación.</p>
+        <!-- HABITACIÓN 3 -->
+        <div class="room-card-sama" data-aos="fade-up" data-aos-delay="300">
+          <div class="room-card-body">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="badge bg-success px-3 py-2 rounded-pill">Familiar / Premium</span>
+              <span class="small text-warning"><i class="bi bi-gem"></i> Suite VIP</span>
             </div>
-            <div class="room-card-body border-top border-secondary d-flex justify-content-between align-items-center">
-              <div>
-                <span class="small text-muted d-block">Desde</span>
-                <span class="room-price-tag">$180.000 COP</span>
-              </div>
-              <a href="#booking" class="btn btn-outline-warning btn-sm">Reservar</a>
+            <h3 class="text-white fw-bold h4 mb-2">Suite Familiar Sama</h3>
+            <p class="text-muted small mb-4">Dos ambientes independientes, 2 camas dobles, sala de estar, minibar surtido y room service preferencial.</p>
+            
+            <div class="mb-4">
+              <span class="room-feature-tag"><i class="bi bi-people"></i> Hasta 4 Pax</span>
+              <span class="room-feature-tag"><i class="bi bi-wifi"></i> Wi-Fi 5G</span>
+              <span class="room-feature-tag"><i class="bi bi-cup-hot"></i> Cafetera VIP</span>
+              <span class="room-feature-tag"><i class="bi bi-shield-check"></i> Seguro Incluido</span>
             </div>
+          </div>
+          <div class="room-card-body border-top border-secondary d-flex justify-content-between align-items-center">
+            <div>
+              <span class="small text-muted d-block">Tarifa por noche</span>
+              <span class="room-price-tag">$180.000 COP</span>
+            </div>
+            <a href="#booking" class="btn btn-outline-warning rounded-pill px-4">Reservar</a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SERVICIOS -->
+  <!-- SERVICIOS BENTO GRID -->
   <section id="services" class="section-padding">
     <div class="container px-md-5">
       <div class="row text-center mb-5 justify-content-center">
         <div class="col-lg-6" data-aos="fade-up">
           <span class="text-warning text-uppercase small fw-bold">✨ Comodidades Incluidas</span>
-          <h2 class="display-5 fw-bold text-white mt-2">Todo lo que Necesitas durante tu Estancia</h2>
+          <h2 class="display-5 fw-bold text-white mt-2">Todo lo que Necesitas para una Estancia Perfecta</h2>
         </div>
       </div>
 
-      <div class="row g-4">
-        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
-          <div class="service-card-sama text-center h-100">
-            <span class="srv-icon-sama">📶</span>
-            <h4 class="text-white h5 fw-bold">Wi-Fi Fibra Óptica</h4>
-            <p class="text-muted small mb-0">Navega a máxima velocidad en todas las habitaciones.</p>
-          </div>
+      <div class="services-bento-grid">
+        <div class="service-card-sama text-center" data-aos="fade-up" data-aos-delay="100">
+          <span class="srv-icon-sama"><i class="bi bi-wifi"></i></span>
+          <h3 class="text-white h5 fw-bold mb-2">Wi-Fi Fibra Óptica</h3>
+          <p class="text-muted small mb-0">Navega y trabaja a máxima velocidad en todas las zonas del hotel.</p>
         </div>
-        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
-          <div class="service-card-sama text-center h-100">
-            <span class="srv-icon-sama">❄️</span>
-            <h4 class="text-white h5 fw-bold">Aire Acondicionado</h4>
-            <p class="text-muted small mb-0">Climatización silenciosa de alta eficiencia.</p>
-          </div>
+        <div class="service-card-sama text-center" data-aos="fade-up" data-aos-delay="200">
+          <span class="srv-icon-sama"><i class="bi bi-snow2"></i></span>
+          <h3 class="text-white h5 fw-bold mb-2">Aire Acondicionado</h3>
+          <p class="text-muted small mb-0">Climatización silenciosa en cada habitación para enfrentar el clima tropical.</p>
         </div>
-        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
-          <div class="service-card-sama text-center h-100">
-            <span class="srv-icon-sama">🚗</span>
-            <h4 class="text-white h5 fw-bold">Parqueadero Privado</h4>
-            <p class="text-muted small mb-0">Seguridad 24/7 para tu vehículo sin costo adicional.</p>
-          </div>
+        <div class="service-card-sama text-center" data-aos="fade-up" data-aos-delay="300">
+          <span class="srv-icon-sama"><i class="bi bi-car-front-fill"></i></span>
+          <h3 class="text-white h5 fw-bold mb-2">Parqueadero Privado</h3>
+          <p class="text-muted small mb-0">Seguridad 24/7 vigilada para tu vehículo sin ningún costo adicional.</p>
         </div>
-        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
-          <div class="service-card-sama text-center h-100">
-            <span class="srv-icon-sama">🍳</span>
-            <h4 class="text-white h5 fw-bold">Desayuno Tipo Buffet</h4>
-            <p class="text-muted small mb-0">Incluido en todas tus reservas directas.</p>
-          </div>
+        <div class="service-card-sama text-center" data-aos="fade-up" data-aos-delay="400">
+          <span class="srv-icon-sama"><i class="bi bi-egg-fried"></i></span>
+          <h3 class="text-white h5 fw-bold mb-2">Desayuno Incluido</h3>
+          <p class="text-muted small mb-0">Saborea opciones regionales e internacionales al reservar directo por WhatsApp.</p>
         </div>
       </div>
     </div>
@@ -175,35 +233,41 @@
       <div class="row g-5 align-items-center">
         <div class="col-lg-6" data-aos="fade-right">
           <span class="text-warning text-uppercase small fw-bold">📲 Reserva Directa Sin Comisiones</span>
-          <h2 class="display-5 fw-bold text-white mt-2">Ahorra el 15% Reservando Directamente</h2>
-          <p class="text-white-50 mb-4">Evita intermediarios de plataformas internacionales. Garantizamos la tarifa más baja del mercado al reservar directamente por WhatsApp con nuestra recepción.</p>
+          <h2 class="display-5 fw-bold text-white mt-2">Ahorra hasta el 15% Reservando Directo</h2>
+          <p class="text-white-50 mb-4">Evita las comisiones extra de plataformas externas. Garantizamos la tarifa más competitiva directamente con recepción por WhatsApp.</p>
 
-          <div class="d-flex align-items-center gap-3 mb-3">
-            <i class="bi bi-shield-check text-warning fs-3"></i>
+          <div class="d-flex align-items-start gap-3 mb-4">
+            <div class="bg-dark p-3 rounded-circle border border-warning text-warning fs-4">
+              <i class="bi bi-shield-check"></i>
+            </div>
             <div>
-              <h5 class="text-white mb-0 fw-bold">Mejor Precio Garantizado</h5>
-              <small class="text-muted">Si encuentras un precio más bajo en Booking, te lo igualamos y damos desayuno gratis.</small>
+              <h3 class="text-white h5 mb-1 fw-bold">Mejor Precio Garantizado</h3>
+              <p class="text-muted small mb-0">Al reservar directamente por este sitio web obtienes la tarifa neta de hotel sin sobrecargas.</p>
             </div>
           </div>
 
-          <div class="d-flex align-items-center gap-3">
-            <i class="bi bi-clock-history text-warning fs-3"></i>
+          <div class="d-flex align-items-start gap-3">
+            <div class="bg-dark p-3 rounded-circle border border-warning text-warning fs-4">
+              <i class="bi bi-clock-history"></i>
+            </div>
             <div>
-              <h5 class="text-white mb-0 fw-bold">Respuesta Inmediata</h5>
-              <small class="text-muted">Confirmación de disponibilidad en menos de 5 minutos por WhatsApp.</small>
+              <h3 class="text-white h5 mb-1 fw-bold">Atención Inmediata 24/7</h3>
+              <p class="text-muted small mb-0">Confirmación de disponibilidad e inquietudes en menos de 5 minutos por WhatsApp.</p>
             </div>
           </div>
         </div>
 
         <div class="col-lg-6" data-aos="fade-left">
           <div class="booking-form-box">
-            <h3 class="text-white fw-bold mb-4">Cotiza tu Reserva</h3>
+            <h3 class="text-white fw-bold mb-4 d-flex align-items-center gap-2">
+              <i class="bi bi-calculator text-warning"></i> Cotizar Estancia
+            </h3>
             <div class="mb-3">
-              <label class="form-label-custom">Nombre Completo</label>
+              <label for="guest-name" class="form-label-custom">Nombre Completo</label>
               <input type="text" id="guest-name" class="form-control form-control-custom" placeholder="Ej: Carlos Mendoza"/>
             </div>
             <div class="mb-3">
-              <label class="form-label-custom">Tipo de Habitación</label>
+              <label for="room-type" class="form-label-custom">Tipo de Habitación</label>
               <select id="room-type" class="form-select form-select-custom">
                 <option>Habitación Sencilla ($90.000/noche)</option>
                 <option>Habitación Doble ($130.000/noche)</option>
@@ -212,24 +276,76 @@
             </div>
             <div class="row mb-3">
               <div class="col-6">
-                <label class="form-label-custom">Check-in</label>
+                <label for="check-in" class="form-label-custom">Check-in</label>
                 <input type="date" id="check-in" class="form-control form-control-custom"/>
               </div>
               <div class="col-6">
-                <label class="form-label-custom">Check-out</label>
+                <label for="check-out" class="form-label-custom">Check-out</label>
                 <input type="date" id="check-out" class="form-control form-control-custom"/>
               </div>
             </div>
 
             <!-- SIMULADOR DE AHORRO -->
-            <div id="calculator-box" class="p-3 my-3 rounded border border-warning bg-dark" style="display:none;">
-              <h5 class="text-warning fw-bold mb-2">Resumen de Ahorro Directo</h5>
+            <div id="calculator-box" class="p-3 my-3" style="display:none;">
+              <h4 class="text-warning fw-bold h6 mb-2"><i class="bi bi-piggy-bank me-1"></i> Resumen de Ahorro Directo</h4>
               <p class="small text-muted mb-1">Noches: <span id="calc-nights" class="text-white fw-bold">0</span></p>
               <p class="small text-muted mb-1">Total Estimado: <span id="calc-total" class="text-white fw-bold">$0 COP</span></p>
-              <p class="small text-success fw-bold border-top border-secondary pt-2 mb-0">🎉 Ahorro Booking (15%): <span id="calc-savings">$0 COP</span></p>
+              <p class="small text-success fw-bold border-top border-secondary pt-2 mb-0">🎉 Ahorro Estimado (15%): <span id="calc-savings">$0 COP</span></p>
             </div>
 
-            <button class="btn btn-hero-primary w-100 mt-2" onclick="enviarConsulta()">📲 Consultar por WhatsApp</button>
+            <button class="btn btn-hero-primary w-100 mt-3" onclick="enviarConsulta()">
+              <i class="bi bi-whatsapp"></i> Consultar por WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN UBICACIÓN -->
+  <section id="location" class="section-padding">
+    <div class="container px-md-5">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <span class="text-warning text-uppercase small fw-bold">📍 Ubicación Estratégica</span>
+          <h2 class="display-5 fw-bold text-white mt-2">En el Corazón de Montería</h2>
+          <p class="text-muted mb-4">Nos encontramos estratégicamente ubicados en la Avenida 1 frente al Parque Ronda del Sinú, brindándote acceso inmediato a la zona turística, financiera y gastronómica de la ciudad.</p>
+
+          <div class="location-card-sama">
+            <div class="d-flex align-items-center gap-3">
+              <i class="bi bi-geo-alt text-warning fs-3"></i>
+              <div>
+                <strong class="text-white d-block">Dirección</strong>
+                <span class="text-muted small">Avenida 1 # 29-10, Montería, Córdoba</span>
+              </div>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+              <i class="bi bi-telephone text-warning fs-3"></i>
+              <div>
+                <strong class="text-white d-block">Teléfono de Recepción</strong>
+                <span class="text-muted small">+57 (604) 781 5455</span>
+              </div>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+              <i class="bi bi-whatsapp text-warning fs-3"></i>
+              <div>
+                <strong class="text-white d-block">Reservas WhatsApp</strong>
+                <span class="text-muted small">+57 300 243 6497</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="ratio ratio-16x9 rounded-4 overflow-hidden border border-warning shadow-lg">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3942.8637771746416!2d-75.8856!3d8.7562!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e5a2fe21a361e6b%3A0x8e87498c8c5c!2sRonda%20del%20Sin%C3%BA!5e0!3m2!1ses!2sco!4v1700000000000" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Mapa de Ubicación Hotel Sama Montería">
+            </iframe>
           </div>
         </div>
       </div>
@@ -240,14 +356,15 @@
   <footer class="py-4 border-top border-secondary bg-dark text-center text-muted small">
     <div class="container">
       <p class="mb-1">© 2026 Hotel Sama Montería · Todos los derechos reservados</p>
-      <p class="mb-0">Sitio desarrollado por <strong class="text-warning">Nexo Digital</strong> · Embudo de Conversión Web</p>
+      <p class="mb-0">Sitio desarrollado por <a href="https://github.com/Vs5467jose/hotel-sama-demo" target="_blank" rel="noopener" class="text-warning text-decoration-none fw-bold">Nexo Digital</a> · <a href="https://vs5467jose.github.io/hotel-sama-demo/" target="_blank" rel="noopener" class="text-warning text-decoration-none">Ver Demo en GitHub Pages 🚀</a></p>
     </div>
   </footer>
 
   <!-- WHATSAPP FLOAT BUTTON -->
-  <a href="https://wa.me/573002436497" class="wa-float-sama" title="Contactar al Hotel Sama por WhatsApp">
+  <a href="https://wa.me/573002436497" class="wa-float-sama" title="Contactar al Hotel Sama por WhatsApp" target="_blank" rel="noopener">
     <i class="bi bi-whatsapp"></i>
   </a>
 
 </body>
 </html>
+

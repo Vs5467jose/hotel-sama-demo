@@ -9,7 +9,7 @@
 | **Dirección** | Avenida 1 # 29-10, Montería, Córdoba (Frente a la Ronda del Sinú) |
 | **Teléfono / Fijo** | +57 604 7815455 |
 | **WhatsApp probable** | +57 300 2436497 |
-| **Tiene página web** | ❌ NO (Solo Booking, Agoda, Kayak) |
+| **Tiene página web** | ❌ NO oficial (✅ **Demo en GitHub Pages:** [hotel-sama-demo](https://vs5467jose.github.io/hotel-sama-demo/) · Repo: [Vs5467jose/hotel-sama-demo](https://github.com/Vs5467jose/hotel-sama-demo)) |
 | **Estado** | 🔵 Prospecto – Sin contactar |
 
 ---
