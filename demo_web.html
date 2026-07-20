@@ -3,221 +3,251 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Hotel Sama | Tu Hogar en Montería frente a la Ronda del Sinú</title>
-  <meta name="description" content="Hospédate en el Hotel Sama de Montería, Córdoba. Habitaciones confortables con aire acondicionado, Wi-Fi gratis y la mejor ubicación frente al Parque Ronda del Sinú."/>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
-  <!-- Archivo de Estilos Externo -->
+  <title>Hotel Sama Montería | Descanso Elegante Frente a la Ronda del Sinú</title>
+  <meta name="description" content="Hospédate en Hotel Sama Montería. Ubicación privilegiada frente al río Sinú, aire acondicionado, Wi-Fi gratis, comodidad 3 estrellas y reserva directa sin comisiones."/>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+
+  <!-- Custom CSS -->
   <link rel="stylesheet" href="css/style.css"/>
-  <!-- Archivo de Lógica de JS Externo -->
+
+  <!-- JS Scripts en Head -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="js/script.js" defer></script>
 </head>
 <body>
 
-<nav>
-  <div class="logo">HOTEL <span>Sama</span></div>
-  <ul class="nav-links">
-    <li><a href="#rooms">Habitaciones</a></li>
-    <li><a href="#services">Servicios</a></li>
-    <li><a href="#direct">Reserva Directa</a></li>
-    <li><a href="#reviews">Reseñas</a></li>
-    <li><a href="#tourist">Alrededores</a></li>
-    <li><a href="#faq">Preguntas</a></li>
-    <li><a href="#booking">Contacto</a></li>
-  </ul>
-  <a href="#booking" class="nav-cta">🏨 Reservar Directo</a>
-</nav>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top py-3">
+    <div class="container px-md-5">
+      <a class="navbar-brand" href="#">HOTEL <span>Sama</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#rooms">Habitaciones</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#direct">Reserva Directa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#location">Ubicación</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-nav-sama text-dark" href="#booking">🏨 Reservar Directo</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-<!-- HERO -->
-<section id="hero">
-  <div class="badge">🌳 Frente a la Ronda del Sinú</div>
-  <h1>Tu descanso ideal <span>en el corazón de Montería</span></h1>
-  <p class="hero-sub">Disfruta de la mejor ubicación en Montería, con vistas únicas a la Ronda del Sinú, confort excepcional, aire acondicionado y Wi-Fi de alta velocidad.</p>
-  <div class="hero-btns">
-    <a href="#booking" class="btn-p">📅 Consultar Reserva</a>
-    <a href="#rooms" class="btn-s">Ver Habitaciones →</a>
-  </div>
-  <div class="stats">
-    <div><div class="stat-num">4.5★</div><div class="stat-label">Calificación Google</div></div>
-    <div><div class="stat-num">100%</div><div class="stat-label">Sin Comisiones</div></div>
-    <div><div class="stat-num">24/7</div><div class="stat-label">Recepción</div></div>
-  </div>
-</section>
-
-<!-- HABITACIONES -->
-<section id="rooms">
-  <div class="rooms-header">
-    <div class="sec-tag">🛏️ Descanso Premium</div>
-    <h2 class="sec-title">Habitaciones Confortables</h2>
-    <p class="sec-sub">Equipadas con todo lo necesario para viajes de negocios o turismo en la capital cordobesa.</p>
-  </div>
-  <div class="rooms-grid">
-    <div class="room-card">
-      <div class="room-visual">🛌</div>
-      <div class="room-body">
-        <div class="room-name">Habitación Estándar</div>
-        <div class="room-desc">Ideal para viajeros individuales. Cama doble, aire acondicionado, televisor LED, Wi-Fi gratis y baño privado moderno.</div>
-        <div class="room-footer">
-          <div class="room-price">$110.000 <span>/ noche</span></div>
-          <a href="#booking" class="btn-room">Reservar</a>
+  <!-- HERO SECTION -->
+  <section id="hero-sama">
+    <div class="container px-md-5 pt-5">
+      <div class="row align-items-center">
+        <div class="col-lg-8 text-start pt-5">
+          <span class="badge badge-gold mb-3" data-aos="fade-right">📍 Montería, Córdoba · Frente a la Ronda del Sinú</span>
+          <h1 class="display-3 fw-bold text-white mb-3" data-aos="fade-up" data-aos-delay="100">Elegancia, Confort y <span>Naturaleza en un Solo Lugar</span></h1>
+          <p class="fs-5 text-white-50 mb-4" data-aos="fade-up" data-aos-delay="200">Disfruta de la mejor ubicación de Montería. Cerca del centro comercial, restaurantes principales y el encanto del parque lineal más grande de Latinoamérica.</p>
+          <div class="d-flex gap-3 flex-wrap" data-aos="fade-up" data-aos-delay="300">
+            <a href="#booking" class="btn btn-hero-primary">📅 Consultar Tarifas Directas</a>
+            <a href="#rooms" class="btn btn-hero-secondary">Ver Habitaciones →</a>
+          </div>
         </div>
       </div>
     </div>
-    <div class="room-card">
-      <div class="room-visual">👥</div>
-      <div class="room-body">
-        <div class="room-name">Habitación Doble</div>
-        <div class="room-desc">Espacio amplio para dos personas. Dos camas dobles, área de trabajo, aire acondicionado silencioso y baño privado amplio.</div>
-        <div class="room-footer">
-          <div class="room-price">$150.000 <span>/ noche</span></div>
-          <a href="#booking" class="btn-room">Reservar</a>
+  </section>
+
+  <!-- SECCIÓN HABITACIONES -->
+  <section id="rooms" class="section-padding bg-dark-2">
+    <div class="container px-md-5">
+      <div class="row text-center mb-5 justify-content-center">
+        <div class="col-lg-6" data-aos="fade-up">
+          <span class="text-warning text-uppercase small fw-bold tracking-wider">🛏️ Nuestras Opciones</span>
+          <h2 class="display-5 fw-bold text-white mt-2">Habitaciones Diseñadas para tu Descanso</h2>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="room-card-sama h-100 d-flex flex-column justify-content-between">
+            <div class="room-card-body">
+              <span class="badge bg-primary mb-2">Individual / Ejecutivo</span>
+              <h3 class="text-white fw-bold h4">Habitación Sencilla</h3>
+              <p class="text-muted small">Cama confort de 1.40m, aire acondicionado, Smart TV, Wi-Fi de alta velocidad y escritorio de trabajo.</p>
+            </div>
+            <div class="room-card-body border-top border-secondary d-flex justify-content-between align-items-center">
+              <div>
+                <span class="small text-muted d-block">Desde</span>
+                <span class="room-price-tag">$90.000 COP</span>
+              </div>
+              <a href="#booking" class="btn btn-outline-warning btn-sm">Reservar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="room-card-sama h-100 d-flex flex-column justify-content-between">
+            <div class="room-card-body">
+              <span class="badge bg-warning text-dark mb-2">Parejas / Trabajo</span>
+              <h3 class="text-white fw-bold h4">Habitación Doble</h3>
+              <p class="text-muted small">Cama Queen Size, balcón con vista parcial, minibar, aire silencioso y baño privado amplio.</p>
+            </div>
+            <div class="room-card-body border-top border-secondary d-flex justify-content-between align-items-center">
+              <div>
+                <span class="small text-muted d-block">Desde</span>
+                <span class="room-price-tag">$130.000 COP</span>
+              </div>
+              <a href="#booking" class="btn btn-outline-warning btn-sm">Reservar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="room-card-sama h-100 d-flex flex-column justify-content-between">
+            <div class="room-card-body">
+              <span class="badge bg-success mb-2">Familiar / Suite</span>
+              <h3 class="text-white fw-bold h4">Suite Familiar Sama</h3>
+              <p class="text-muted small">Dos ambientes independientes, dos camas dobles, zona de estar, cafetera y servicio a la habitación.</p>
+            </div>
+            <div class="room-card-body border-top border-secondary d-flex justify-content-between align-items-center">
+              <div>
+                <span class="small text-muted d-block">Desde</span>
+                <span class="room-price-tag">$180.000 COP</span>
+              </div>
+              <a href="#booking" class="btn btn-outline-warning btn-sm">Reservar</a>
+            </div>
+          </div>
         </div>
       </div>
     </div>
-    <div class="room-card">
-      <div class="room-visual">🌟</div>
-      <div class="room-body">
-        <div class="room-name">Habitación Executive Suite</div>
-        <div class="room-desc">Nuestra mejor habitación con vistas al Parque Ronda del Sinú. Cama King Size, sala de estar, mini bar y acabados de lujo.</div>
-        <div class="room-footer">
-          <div class="room-price">$200.000 <span>/ noche</span></div>
-          <a href="#booking" class="btn-room">Reservar</a>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="services" class="section-padding">
+    <div class="container px-md-5">
+      <div class="row text-center mb-5 justify-content-center">
+        <div class="col-lg-6" data-aos="fade-up">
+          <span class="text-warning text-uppercase small fw-bold">✨ Comodidades Incluidas</span>
+          <h2 class="display-5 fw-bold text-white mt-2">Todo lo que Necesitas durante tu Estancia</h2>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-card-sama text-center h-100">
+            <span class="srv-icon-sama">📶</span>
+            <h4 class="text-white h5 fw-bold">Wi-Fi Fibra Óptica</h4>
+            <p class="text-muted small mb-0">Navega a máxima velocidad en todas las habitaciones.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-card-sama text-center h-100">
+            <span class="srv-icon-sama">❄️</span>
+            <h4 class="text-white h5 fw-bold">Aire Acondicionado</h4>
+            <p class="text-muted small mb-0">Climatización silenciosa de alta eficiencia.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-card-sama text-center h-100">
+            <span class="srv-icon-sama">🚗</span>
+            <h4 class="text-white h5 fw-bold">Parqueadero Privado</h4>
+            <p class="text-muted small mb-0">Seguridad 24/7 para tu vehículo sin costo adicional.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-card-sama text-center h-100">
+            <span class="srv-icon-sama">🍳</span>
+            <h4 class="text-white h5 fw-bold">Desayuno Tipo Buffet</h4>
+            <p class="text-muted small mb-0">Incluido en todas tus reservas directas.</p>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- SERVICIOS -->
-<section id="services">
-  <div class="sec-tag">✨ Comodidades</div>
-  <h2 class="sec-title">Servicios Pensados para Ti</h2>
-  <div class="services-grid">
-    <div class="service-box"><span class="srv-icon">📶</span><div class="srv-title">Wi-Fi de Alta Velocidad</div><div class="srv-text">Conexión inalámbrica gratuita y veloz en todas las habitaciones y áreas comunes del hotel.</div></div>
-    <div class="service-box"><span class="srv-icon">❄️</span><div class="srv-title">Aire Acondicionado</div><div class="srv-text">Climatización regulable para que descanses del calor monteriano con la temperatura ideal.</div></div>
-    <div class="service-box"><span class="srv-icon">☕</span><div class="srv-title">Desayuno Incluido</div><div class="srv-text">Comienza el día con un desayuno típico cordobés servido todas las mañanas.</div></div>
-    <div class="service-box"><span class="srv-icon">🌳</span><div class="srv-title">Ubicación Inmejorable</div><div class="srv-text">A pasos de la Ronda del Sinú, perfecto para caminar, hacer ejercicio y disfrutar de la naturaleza.</div></div>
-  </div>
-</section>
+  <!-- FORMULARIO & CALCULADORA -->
+  <section id="booking" class="section-padding bg-dark-2">
+    <div class="container px-md-5">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6" data-aos="fade-right">
+          <span class="text-warning text-uppercase small fw-bold">📲 Reserva Directa Sin Comisiones</span>
+          <h2 class="display-5 fw-bold text-white mt-2">Ahorra el 15% Reservando Directamente</h2>
+          <p class="text-white-50 mb-4">Evita intermediarios de plataformas internacionales. Garantizamos la tarifa más baja del mercado al reservar directamente por WhatsApp con nuestra recepción.</p>
 
-<!-- RESERVA DIRECTA -->
-<section id="direct">
-  <div class="sec-tag">🛡️ Reserva sin Intermediarios</div>
-  <h2 class="sec-title">¿Por qué Reservar Directamente con Nosotros?</h2>
-  <div class="direct-grid">
-    <div class="direct-card"><span class="direct-icon">💸</span><div class="direct-title">Tarifas Más Bajas Garantizadas</div><div class="direct-desc">Al reservar directamente por nuestra web o WhatsApp, ahorras las comisiones que cobran Booking y Expedia.</div></div>
-    <div class="direct-card"><span class="direct-icon">🤝</span><div class="direct-title">Trato Humano y Directo</div><div class="direct-desc">Cualquier cambio o solicitud de última hora la gestionas directamente con nuestra recepción, sin intermediarios.</div></div>
-    <div class="direct-card"><span class="direct-icon">🔑</span><div class="direct-title">Mejor Asignación de Habitación</div><div class="direct-desc">Los clientes directos tienen prioridad para recibir habitaciones con mejor vista o mayor amplitud según disponibilidad.</div></div>
-  </div>
-</section>
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <i class="bi bi-shield-check text-warning fs-3"></i>
+            <div>
+              <h5 class="text-white mb-0 fw-bold">Mejor Precio Garantizado</h5>
+              <small class="text-muted">Si encuentras un precio más bajo en Booking, te lo igualamos y damos desayuno gratis.</small>
+            </div>
+          </div>
 
-<!-- TESTIMONIOS -->
-<section id="reviews">
-  <div class="sec-tag">⭐ Opiniones de Huéspedes</div>
-  <h2 class="sec-title">Lo que Dicen Quienes se Hospedaron</h2>
-  <div class="reviews-grid">
-    <div class="review-card"><div class="stars">★★★★★</div><p class="rev-text">"La ubicación es espectacular, justo al frente del parque Ronda del Sinú. Las habitaciones son cómodas, limpias y el aire acondicionado enfría super bien. Volveré."</p><div class="rev-author"><div class="avatar">AM</div><div><div class="author-name">Andrés M.</div><div class="auth-loc">Viaje de Negocios · Google Reviews</div></div></div></div>
-    <div class="review-card"><div class="stars">★★★★☆</div><p class="rev-text">"Muy buen hotel en el centro de Montería. La atención del personal fue muy atenta y nos ayudaron a organizar nuestro transporte. Wifi rápido."</p><div class="rev-author"><div class="avatar">CL</div><div><div class="auth-name">Clara L.</div><div class="auth-loc">Turista · Booking.com Reviews</div></div></div></div>
-    <div class="review-card"><div class="stars">★★★★★</div><p class="rev-text">"Excelente relación calidad-precio. Que esté frente a la Ronda es un plus increíble para salir a caminar por la tarde. Muy recomendado."</p><div class="rev-author"><div class="avatar">JR</div><div><div class="auth-name">Juan R.</div><div class="auth-loc">Turista · Agoda Reviews</div></div></div></div>
-  </div>
-</section>
+          <div class="d-flex align-items-center gap-3">
+            <i class="bi bi-clock-history text-warning fs-3"></i>
+            <div>
+              <h5 class="text-white mb-0 fw-bold">Respuesta Inmediata</h5>
+              <small class="text-muted">Confirmación de disponibilidad en menos de 5 minutos por WhatsApp.</small>
+            </div>
+          </div>
+        </div>
 
-<!-- GUÍA ALREDEDORES (NUEVO) -->
-<section id="tourist">
-  <div class="sec-tag">🗺️ Montería a tu Alcance</div>
-  <h2 class="sec-title">Una Ubicación Insuperable</h2>
-  <p class="sec-sub">El Hotel Sama te sitúa a pocos metros de las principales atracciones culturales, naturales y comerciales de la ciudad.</p>
-  <div class="services-grid">
-    <div class="service-box"><span class="srv-icon">🌳</span><div class="srv-title">Ronda del Sinú</div><div class="srv-text">Ubicado justo enfrente. Un hermoso parque ecológico lineal con fauna exótica (monos, iguanas) ideal para pasear.</div></div>
-    <div class="service-box"><span class="srv-icon">⛪</span><div class="srv-title">Centro Histórico</div><div class="srv-text">A 5 minutos a pie de la Catedral de San Jerónimo, la Gobernación y la Plaza de Bolívar de Montería.</div></div>
-    <div class="service-box"><span class="srv-icon">⛵</span><div class="srv-title">Paseo en Planchón</div><div class="srv-text">Cruza el río Sinú en las tradicionales embarcaciones artesanales a pocos pasos del hotel.</div></div>
-    <div class="service-box"><span class="srv-icon">🛍️</span><div class="srv-title">Bancos y Comercio</div><div class="srv-text">Rápido acceso a la zona financiera y las principales avenidas comerciales del centro de la ciudad.</div></div>
-  </div>
-</section>
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="booking-form-box">
+            <h3 class="text-white fw-bold mb-4">Cotiza tu Reserva</h3>
+            <div class="mb-3">
+              <label class="form-label-custom">Nombre Completo</label>
+              <input type="text" id="guest-name" class="form-control form-control-custom" placeholder="Ej: Carlos Mendoza"/>
+            </div>
+            <div class="mb-3">
+              <label class="form-label-custom">Tipo de Habitación</label>
+              <select id="room-type" class="form-select form-select-custom">
+                <option>Habitación Sencilla ($90.000/noche)</option>
+                <option>Habitación Doble ($130.000/noche)</option>
+                <option>Suite Familiar Sama ($180.000/noche)</option>
+              </select>
+            </div>
+            <div class="row mb-3">
+              <div class="col-6">
+                <label class="form-label-custom">Check-in</label>
+                <input type="date" id="check-in" class="form-control form-control-custom"/>
+              </div>
+              <div class="col-6">
+                <label class="form-label-custom">Check-out</label>
+                <input type="date" id="check-out" class="form-control form-control-custom"/>
+              </div>
+            </div>
 
-<!-- PREGUNTAS FRECUENTES (NUEVO) -->
-<section id="faq">
-  <div class="sec-tag">❓ Preguntas Frecuentes</div>
-  <h2 class="sec-title">Resolvemos tus Dudas</h2>
-  <div style="margin-top: 3rem; display: flex; flex-direction: column; gap: 1rem; max-width: 800px; margin-inline: auto;">
-    <div class="faq-item" style="background: var(--navy-light); border: 1px solid rgba(201,168,76,0.1); border-radius: 12px; padding: 1.2rem; cursor: pointer; transition: all 0.3s;">
-      <div class="faq-question" style="font-weight: 700; display: flex; justify-content: space-between; align-items: center;">
-        <span>¿El desayuno está incluido en la tarifa?</span>
-        <span class="faq-icon" style="color:var(--gold);">+</span>
-      </div>
-      <div class="faq-answer" style="margin-top: 0.8rem; color: var(--muted); font-size: 0.9rem; display: none; line-height: 1.5;">
-        Sí, todas nuestras tarifas de reserva directa (vía WhatsApp o esta web) incluyen desayuno cordobés de cortesía todas las mañanas.
-      </div>
-    </div>
-    <div class="faq-item" style="background: var(--navy-light); border: 1px solid rgba(201,168,76,0.1); border-radius: 12px; padding: 1.2rem; cursor: pointer; transition: all 0.3s;">
-      <div class="faq-question" style="font-weight: 700; display: flex; justify-content: space-between; align-items: center;">
-        <span>¿El hotel cuenta con parqueadero privado?</span>
-        <span class="faq-icon" style="color:var(--gold);">+</span>
-      </div>
-      <div class="faq-answer" style="margin-top: 0.8rem; color: var(--muted); font-size: 0.9rem; display: none; line-height: 1.5;">
-        Sí, disponemos de zona de parqueo privada y segura para los huéspedes sin costo adicional.
+            <!-- SIMULADOR DE AHORRO -->
+            <div id="calculator-box" class="p-3 my-3 rounded border border-warning bg-dark" style="display:none;">
+              <h5 class="text-warning fw-bold mb-2">Resumen de Ahorro Directo</h5>
+              <p class="small text-muted mb-1">Noches: <span id="calc-nights" class="text-white fw-bold">0</span></p>
+              <p class="small text-muted mb-1">Total Estimado: <span id="calc-total" class="text-white fw-bold">$0 COP</span></p>
+              <p class="small text-success fw-bold border-top border-secondary pt-2 mb-0">🎉 Ahorro Booking (15%): <span id="calc-savings">$0 COP</span></p>
+            </div>
+
+            <button class="btn btn-hero-primary w-100 mt-2" onclick="enviarConsulta()">📲 Consultar por WhatsApp</button>
+          </div>
+        </div>
       </div>
     </div>
-    <div class="faq-item" style="background: var(--navy-light); border: 1px solid rgba(201,168,76,0.1); border-radius: 12px; padding: 1.2rem; cursor: pointer; transition: all 0.3s;">
-      <div class="faq-question" style="font-weight: 700; display: flex; justify-content: space-between; align-items: center;">
-        <span>¿A qué hora se realiza el Check-in y Check-out?</span>
-        <span class="faq-icon" style="color:var(--gold);">+</span>
-      </div>
-      <div class="faq-answer" style="margin-top: 0.8rem; color: var(--muted); font-size: 0.9rem; display: none; line-height: 1.5;">
-        El Check-in se realiza a partir de las 3:00 p.m. y el Check-out es hasta la 1:00 p.m.
-      </div>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- CONTACTO & RESERVAS -->
-<section id="booking">
-  <div>
-    <div class="sec-tag">📍 Ubicación y Contacto</div>
-    <h2 class="sec-title">Reserva Directa sin Comisiones</h2>
-    <p class="sec-sub">Escríbenos para verificar disponibilidad. Te contestamos en minutos y te garantizamos la mejor tarifa disponible.</p>
-    <div class="info-list">
-      <div class="info-item"><div class="ii-icon">📍</div><span>Avenida 1 # 29-10, Montería, Córdoba (Frente a la Ronda del Sinú)</span></div>
-      <div class="info-item"><div class="ii-icon">📞</div><span>+57 604 7815455</span></div>
-      <div class="info-item"><div class="ii-icon">✉️</div><span>recepcion@hotelsama.com</span></div>
-      <div class="info-item"><div class="ii-icon">🔑</div><span>Reservas 100% directas y seguras</span></div>
+  <!-- FOOTER -->
+  <footer class="py-4 border-top border-secondary bg-dark text-center text-muted small">
+    <div class="container">
+      <p class="mb-1">© 2026 Hotel Sama Montería · Todos los derechos reservados</p>
+      <p class="mb-0">Sitio desarrollado por <strong class="text-warning">Nexo Digital</strong> · Embudo de Conversión Web</p>
     </div>
-  </div>
-  <div class="form-box">
-    <h3>Consulta de Disponibilidad</h3>
-    <div class="fg"><label>Nombre Completo</label><input type="text" id="guest-name" placeholder="Ej: Carlos Ortiz"/></div>
-    <div class="fg"><label>Tipo de Habitación</label>
-      <select id="room-type">
-        <option>Habitación Estándar ($110.000/noche)</option>
-        <option>Habitación Doble ($150.000/noche)</option>
-        <option>Habitación Executive Suite ($200.000/noche)</option>
-      </select>
-    </div>
-    <div class="fg"><label>Fecha de Check-in</label><input type="date" id="check-in"/></div>
-    <div class="fg"><label>Fecha de Check-out</label><input type="date" id="check-out"/></div>
-    <div class="fg"><label>Número de Huéspedes</label><input type="number" id="guests" min="1" max="4" value="1"/></div>
-    
-    <!-- Simulador de Ahorro y Tarifas -->
-    <div id="calculator-box" style="margin: 1.2rem 0; padding: 1.2rem; background: rgba(201,168,76,0.08); border: 1px dashed var(--gold); border-radius: 12px; display: none;">
-      <h4 style="font-family:'Playfair Display',serif; color:var(--gold); margin-bottom: 0.5rem; font-size: 1.05rem;">Resumen de Ahorro Directo</h4>
-      <p style="font-size:0.85rem; color:var(--muted); margin-bottom: 0.3rem;">Estadía: <span id="calc-nights" style="color:var(--text); font-weight:600;">0</span> noches</p>
-      <p style="font-size:0.85rem; color:var(--muted); margin-bottom: 0.3rem;">Valor Total: <span id="calc-total" style="color:var(--text); font-weight:600;">$0 COP</span></p>
-      <p style="font-size:0.9rem; color:#25D366; font-weight: 700; margin-top: 0.5rem; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 0.5rem;">🎉 Ahorro Booking (15%): <span id="calc-savings">$0 COP</span></p>
-    </div>
+  </footer>
 
-    <button class="btn-form" onclick="enviarConsulta()">📲 Consultar Disponibilidad por WhatsApp</button>
-  </div>
-</section>
-
-<footer>
-  <div class="footer-logo">HOTEL Sama</div>
-  <div class="footer-copy">© 2026 Hotel Sama · Montería, Córdoba · Todos los derechos reservados</div>
-  <div class="footer-links">
-    <p>Diseño web por <strong style="color:var(--gold)">Nexo Digital</strong> · ¿Quieres una web sin comisiones? 📲</p>
-  </div>
-</footer>
-
-<!-- Botón Flotante a WhatsApp -->
-<a href="https://wa.me/573002436497" class="wa-float" title="Escríbenos por WhatsApp">💬</a>
+  <!-- WHATSAPP FLOAT BUTTON -->
+  <a href="https://wa.me/573002436497" class="wa-float-sama" title="Contactar al Hotel Sama por WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
 
 </body>
 </html>
